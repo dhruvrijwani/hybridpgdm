@@ -47,6 +47,7 @@ Pages: `/` (landing page), `/thank-you` (after an enquiry; point the CRM redirec
 - **Writing style:** headings in sentence case (only names keep capitals). The programme name is "360° Hybrid PGDM"; "Welingkar PGDM Hybrid" is a search keyword and stays as written, without 360°.
 - **Section order, or hiding a section:** the `order` list at the top of the content file.
 - **Images:** `public/assets/img/`. Replace a file with one of the same name, or change the file name in the content file.
+- **Videos:** `public/assets/video/` (H.264 MP4, 854 x 480, web-optimised). Each Impact story names its video and poster image in the content file; the card opens the video in a player on the page.
 - **Colours and spacing:** the variables at the top of `public/assets/css/main.css` (`--green`, `--purple`, `--lime`, …).
 
 ## Run it on a computer
@@ -79,7 +80,6 @@ The server needs `mod_rewrite` (Drupal already uses it). `mod_expires`, `mod_def
 
 | Item | Where it shows | Now |
 |---|---|---|
-| Impact stories: videos, photos, quotes, names | Impact Stories | Placeholder text and stock-style photos from the Figma file |
 | Brochure PDF | Hero, phone bar | Opens the enquiry form |
 | ExtraaEdge form on welingkar.org | Hero | Uses form-24 from the Yangpoo account |
 | Industry-background figures | (not on this page) | Live page shares add up to 81% |

@@ -61,7 +61,7 @@ return [
     'programme' => [
         'title' => 'Welingkar 360° Hybrid PGDM',
         'intro' => 'Experience our online PGDM programme designed for working professionals, combining flexible learning, global credentials, industry exposure, expert interactions and collaboration to build capabilities for an evolving world.',
-        'image' => ['src' => 'photo-classroom.webp', 'alt' => 'Students in a WeSchool classroom'],
+        'image' => ['src' => 'photo-programme.webp', 'alt' => 'Students studying together on campus'],
         'image_caption' => 'Learning at WeSchool',
         'features' => [
             ['icon' => 'experiential', 'title' => 'Experiential learning',            'text' => 'Go beyond course material through workshops and practical learning experiences.'],
@@ -163,14 +163,25 @@ return [
         'cta' => 'Apply Now',
     ],
 
-    /* 9 ─ Impact stories (placeholders until Welingkar supplies the stories) */
+    /* 9 ─ Impact stories: four video testimonials */
     'stories' => [
         'title' => 'Impact stories',
         'lead'  => 'Hear from our Alumfluencers',
         'items' => [
-            ['img' => 'story-1.webp', 'title' => 'The hybrid experience',   'quote' => 'The weekend workshops and live sessions let me keep my job and still learn with people from very different industries.', 'name' => 'Learner name', 'role' => 'Designation, Organisation', 'video' => '', 'placeholder' => true],
-            ['img' => 'story-2.webp', 'title' => 'The 360° Hybrid PGDM impact',  'quote' => 'I could plan my exams around work. The case studies were from businesses I deal with every week.',                       'name' => 'Learner name', 'role' => 'Designation, Organisation', 'video' => '', 'placeholder' => true],
-            ['img' => 'story-3.webp', 'title' => 'The career leap',         'quote' => 'The Harvard ManageMentor courses in year one gave me a vocabulary I now use in every review meeting.',                    'name' => 'Learner name', 'role' => 'Designation, Organisation', 'video' => '', 'placeholder' => true],
+            // Video testimonials supplied by Welingkar (December 2026). One-line quotes from the client's
+            // "Welingkar testimonials" sheet; names and designations from the captions in each video.
+            ['video' => 'story-vipul-gala.mp4',     'img' => 'story-vipul-gala.webp',     'title' => 'The hybrid experience',
+             'quote' => 'This helped me interact with people from different backgrounds, and also allowed me to gain experiences from them.',
+             'name' => 'Vipul Gala',     'role' => 'Director, Vertical Solutions'],
+            ['video' => 'story-navmita-nandi.mp4',  'img' => 'story-navmita-nandi.webp',  'title' => 'The 360° Hybrid PGDM impact',
+             'quote' => 'The HR programme helped me a lot in my career while slowly moving to different departments.',
+             'name' => 'Navmita Nandi',  'role' => 'Product Specialist, Citibank'],
+            ['video' => 'story-manoj-kulkarni.mp4', 'img' => 'story-manoj-kulkarni.webp', 'title' => 'The career leap',
+             'quote' => 'This experience has been memorable, and has changed my life in many ways.',
+             'name' => 'Manoj Kulkarni', 'role' => 'Vice President, Tata Housing Development Co. Ltd'],
+            ['video' => 'story-sunil-maniar.mp4',   'img' => 'story-sunil-maniar.webp',   'title' => 'Work and study together',   // title to confirm
+             'quote' => 'Welingkar offers people who want to pursue further studies an extra edge, since it offers the advantage of working and studying at the same time.',
+             'name' => 'Sunil Maniar',   'role' => 'Director, Code Event & Design'],
         ],
         'cta' => 'Apply Now',
     ],

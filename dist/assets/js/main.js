@@ -194,6 +194,24 @@
     Object.keys(map).forEach(function (k) { io4.observe(document.getElementById(k)); });
   }
 
+  /* ---- Impact stories: open each video in a player; stop it on close ---- */
+  var vp = $('.vplayer');
+  if (vp && typeof vp.showModal === 'function') {
+    var vid = $('.vplayer__video', vp), lastBtn = null;
+    $$('.story__play[data-video]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        lastBtn = b; vid.poster = b.getAttribute('data-poster') || ''; vid.src = b.getAttribute('data-video');
+        vp.showModal(); var pr = vid.play(); if (pr && pr.catch) pr.catch(function () {});
+      });
+    });
+    var shut = function () { if (vp.open) vp.close(); };
+    $('.vplayer__close', vp).addEventListener('click', shut);
+    vp.addEventListener('click', function (e) { if (e.target === vp) shut(); });
+    vp.addEventListener('close', function () { vid.pause(); vid.removeAttribute('src'); vid.load(); if (lastBtn) lastBtn.focus(); });
+  } else {
+    $$('.story__play[data-video]').forEach(function (b) { b.addEventListener('click', function () { window.open(b.getAttribute('data-video'), '_blank', 'noopener'); }); });
+  }
+
   /* ---- Lead form: hide the loading note once the CRM widget has drawn its form ---- */
   var crm = $('.form-card__crm');
   if (crm && 'MutationObserver' in window) {

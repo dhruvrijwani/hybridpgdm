@@ -70,8 +70,9 @@ return [
             ['icon' => 'people',       'title' => 'Personal Contact Programs',        'text' => 'Opt for Personal Contact Programs for additional academic interaction.'],
             ['icon' => 'mic',          'title' => 'Learn from industry experts',      'text' => 'Gain learning exposure through online and offline training led by industry professionals.'],
             ['icon' => 'clock',        'title' => 'Flexible lecture & exam timings',  'text' => 'Manage your learning around your professional and personal commitments.'],
-            ['icon' => 'always',       'title' => '24/7 learning access',             'text' => 'Access your online PGDM learning content whenever it fits your schedule.'],
-            ['icon' => 'screen',       'title' => 'Virtual classroom',                'text' => 'Learn through an accessible online classroom environment for flexible PGDM learning.'],
+            // 7 and 8 updated from the content PDF (3 Dec 2026): "24/7 learning access" and "Virtual classroom" combined; "Networking" added
+            ['icon' => 'always',       'title' => '24/7 learning access',             'text' => 'Access learning content anytime through a virtual classroom designed to support your online PGDM learning.'],
+            ['icon' => 'network',      'title' => 'Networking',                       'text' => 'Build connections through Welingkar’s strong digital alumni network and attend alumni events across India and globally. Access networking opportunities, placement assistance and alumni benefits.'],
         ],
         'cta' => 'Apply Now',
     ],

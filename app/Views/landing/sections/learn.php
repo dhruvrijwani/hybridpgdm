@@ -40,7 +40,7 @@ $n = count($s['steps']);
         <img class="env__ring" src="<?= asset('img/learn-ring.svg') ?>" alt="" width="600" height="500">
         <?php foreach ($s['steps'] as $i => $st): ?>
           <div class="scene<?= $i === 0 ? ' is-on' : '' ?>">
-            <img class="scene__img" src="<?= asset('img/' . $st['img']) ?>" alt="" loading="<?= $i === 0 ? 'eager' : 'lazy' ?>" width="1100" height="800">
+            <img class="scene__img" src="<?= asset('img/' . $st['img']) ?>" alt="" loading="<?= $i === 0 ? 'eager' : 'lazy' ?>" width="1100" height="800"<?= isset($st['pos']) ? ' style="object-position:' . e($st['pos']) . '"' : '' ?>>
             <div class="frag frag--a"><?= $frags[$i][0] ?? '' ?></div>
             <div class="frag frag--b"><?= $frags[$i][1] ?? '' ?></div>
           </div>

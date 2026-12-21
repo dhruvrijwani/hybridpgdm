@@ -914,11 +914,6 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .thanks__in img { height: 140px; width: auto; }
 .thanks .hero__cta { justify-content: center; }
 
-/* ---------- Placeholder markers (config: show_placeholders) ---------- */
-.show-ph .ph { position: relative; outline: 2px dashed rgba(141, 198, 63, .9); outline-offset: -2px; }
-.show-ph .ph[data-ph]::after { content: attr(data-ph); position: absolute; right: 8px; bottom: 8px; z-index: 5; padding: 4px 8px; border-radius: 3px; background: #FFF6C2; color: #5A4A00; font: 700 .68rem/1 var(--font); }
-.show-ph .acc__mark.ph::after { right: auto; left: 0; bottom: auto; top: calc(100% + 4px); white-space: nowrap; }
-
 /* ---------- Motion ---------- */
 .rv { opacity: 0; transform: translateY(18px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
 .rv.in { opacity: 1; transform: none; }

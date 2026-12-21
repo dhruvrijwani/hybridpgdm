@@ -34,8 +34,8 @@ hybrid-pgdm/
 │   └── helpers.php           escaping, asset URLs, icons
 ├── config/app.php            settings per server (address, CRM form, brochure, analytics)
 ├── content/hybrid-pgdm.php   ALL page copy
-├── tools/build-static.php    makes a static snapshot in dist/
-└── dist/                     static snapshot for review (open dist/index.html)
+├── tools/build-static.php    old static export; do not run, it replaces dist/
+└── dist/                     the pages Vercel publishes for review
 ```
 
 Pages: `/` (landing page), `/thank-you` (after an enquiry; point the CRM redirect here to count ad conversions), anything else returns a 404 page.
@@ -53,11 +53,22 @@ Pages: `/` (landing page), `/thank-you` (after an enquiry; point the CRM redirec
 ## Run it on a computer
 
 With PHP installed: `cd public` then `php -S localhost:8080`, and open http://localhost:8080.
-Without PHP: open `dist/index.html` (a snapshot; rebuild it with `php tools/build-static.php` after edits).
+Without PHP: open `dist/index.html`.
 
 ## Review link (GitHub + Vercel)
 
-Vercel publishes the static snapshot in `dist/` (set in `vercel.json`; no build step, and every page is sent with `noindex`). After any edit: run `php tools/build-static.php`, commit, push; Vercel redeploys on its own.
+Vercel publishes `dist/` as it is (set in `vercel.json`; no build step, and every page is sent with `noindex`). Push to `main` and Vercel redeploys on its own.
+
+| Address | Page |
+|---|---|
+| `/` | Main Hybrid PGDM landing page |
+| `/thank-you/` | Its thank-you page |
+| `/corporate-training/` | Landing page for working and corporate professionals (L&D, LinkedIn ads) |
+| `/corporate-training/thank-you/` | Its thank-you page |
+
+`dist/` is a copy of the finished static pages that go to welingkaronline.org, not output of the PHP app. **Do not run `tools/build-static.php`: it empties `dist/` and replaces these pages with the older PHP version.**
+
+The tracking tags (Google Tag Manager, Microsoft Clarity) are left out of the copies in `dist/`, so review visits do not count as campaign traffic or conversions. The pages uploaded to welingkaronline.org keep them.
 
 The enquiry form on the review link is the live CRM form: a test submission creates a real lead.
 

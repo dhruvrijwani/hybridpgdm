@@ -121,7 +121,7 @@ html:not(.no-js) .hdr:not(.is-stuck, .is-open) { background: transparent; }
 .hero { position: relative; isolation: isolate; overflow: hidden; margin-top: calc(var(--hdr) * -1); padding-top: var(--hdr); background: var(--purple); color: #FFFFFF; }
 .hero__bg { position: absolute; inset: 0; z-index: -2; background: radial-gradient(110% 90% at 88% 14%, #8857BD 0%, #6B4590 40%, var(--purple) 74%); }
 @media (min-width: 1080px) {
-  .hero__bg::before { content: ""; position: absolute; inset: 0; background: url("../img/hero-boardroom.webp") 50% 0 / cover no-repeat; filter: grayscale(1) contrast(1.1); mix-blend-mode: multiply; opacity: .78; }
+  .hero__bg::before { content: ""; position: absolute; inset: 0; background: url("../img/hero-boardroom.webp") 50% 62% / cover no-repeat; filter: grayscale(1) contrast(1.2) brightness(1.15); mix-blend-mode: multiply; opacity: 1; }
   .hero__bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--purple) 0%, rgba(88, 57, 114, .92) 36%, rgba(88, 57, 114, .3) 72%, rgba(88, 57, 114, 0) 100%), linear-gradient(0deg, var(--purple) 0%, rgba(88, 57, 114, 0) 30%); }
 }
 .hero__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 40px; padding-block: 30px 108px; }

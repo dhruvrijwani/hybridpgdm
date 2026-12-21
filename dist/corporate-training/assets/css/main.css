@@ -124,9 +124,6 @@ html:not(.no-js) .hdr:not(.is-stuck, .is-open) { background: transparent; }
   .hero__bg::before { content: ""; position: absolute; inset: 0; background: url("../img/hero-boardroom.webp") 50% 0 / cover no-repeat; filter: grayscale(1) contrast(1.1); mix-blend-mode: multiply; opacity: .78; }
   .hero__bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--purple) 0%, rgba(88, 57, 114, .92) 36%, rgba(88, 57, 114, .3) 72%, rgba(88, 57, 114, 0) 100%), linear-gradient(0deg, var(--purple) 0%, rgba(88, 57, 114, 0) 30%); }
 }
-/* Brand triangle cluster (the client's own artwork, unaltered), small and tucked into the top-right corner */
-.hero__cluster { display: none; position: absolute; z-index: -1; right: clamp(8px, 2vw, 40px); top: calc(var(--hdr) + 18px); width: 150px; height: auto; pointer-events: none; }
-@media (min-width: 1080px) { .hero__cluster { display: block; width: 168px; top: calc(var(--hdr) + 10px); } }
 .hero__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 40px; padding-block: 30px 108px; }
 .hero__title { font: 700 clamp(1.9rem, 9.6vw, 3.5rem)/1.05 var(--font); letter-spacing: -.045em; }
 .hero__title em { color: var(--lime); }

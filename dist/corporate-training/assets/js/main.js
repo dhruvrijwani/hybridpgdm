@@ -127,11 +127,11 @@
     players.forEach(function (b) { b.addEventListener('click', function () { window.open(b.getAttribute('data-video'), '_blank', 'noopener'); }); });
   }
 
-  /* ---- Lead form (ExtraaEdge form-24, shared with the main landing page) ----
+  /* ---- Lead form (ExtraaEdge form-34) ----
      Once the widget has drawn its form: hide the loading note, and send people
      who submit here to this page's own thank-you page, in the same tab.
      The shared CRM form itself is not changed. */
-  var FORM = 'form-24', crm = $('.form-card__crm');
+  var FORM = 'form-34', crm = $('.form-card__crm');
   function ownThankYou() {
     var c = window.formConfiguration && window.formConfiguration[FORM] && window.formConfiguration[FORM].config;
     if (!c || !c.feedback) return false;
